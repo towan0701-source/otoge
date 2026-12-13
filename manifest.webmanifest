@@ -1,0 +1,14 @@
+{
+  "name": "Otoge-",
+  "short_name": "Otoge-",
+  "description": "Otoge- — プロセカ風 4レーン音ゲー。BPM同期の譜面データと3段階の難易度で遊べるリズムゲーム。",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07070F",
+  "theme_color": "#07070F",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
